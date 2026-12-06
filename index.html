@@ -47,7 +47,8 @@
         { "@type": "Question", "name": "How much energy do LED bulbs save?", "acceptedAnswer": { "@type": "Answer", "text": "LEDs use at least 75% less energy than incandescent bulbs, according to the US Department of Energy and ENERGY STAR. The exact saving depends on the bulbs you compare: the defaults in the LED Savings Calculator — a 60 W incandescent replaced by a 9 W LED — use 85% less energy and save $96.22 a year across 10 bulbs used 3 hours a day." } },
         { "@type": "Question", "name": "How much does it cost to charge an electric car?", "acceptedAnswer": { "@type": "Answer", "text": "It depends on the battery and your rate. Charging a 75 kWh battery from 20% to 80% adds 45 kWh, which costs $7.75 at 17.23¢/kWh. Per mile, a typical EV uses 25–40 kWh per 100 miles (EPA ratings); at the default 35 kWh/100 mi the cost is 6.03¢ per mile, or $60.30 a month for 1,000 miles." } },
         { "@type": "Question", "name": "How much electricity does a 1 kW solar system produce?", "acceptedAnswer": { "@type": "Answer", "text": "About 1,400 kWh per year at the US average, based on NREL PVWatts estimates (a median of about 1,370 kWh and a household-weighted average of about 1,414 kWh per kW per year). Sunny locations produce more and cloudy ones less, so the output field in the Solar Panel Savings Calculator is editable — use a quote or a PVWatts figure for your own roof if you have one." } },
-        { "@type": "Question", "name": "Is this financial or energy advice?", "acceptedAnswer": { "@type": "Answer", "text": "No. These calculators give estimates from the figures you enter and the published averages labelled on this page. They are not financial or energy advice, and they cannot know your utility's exact tariff, taxes or tier structure. For a billing question, check your own electricity bill or ask your utility; for a solar purchase, get quotes for your own roof." } }
+        { "@type": "Question", "name": "Is this financial or energy advice?", "acceptedAnswer": { "@type": "Answer", "text": "No. These calculators give estimates from the figures you enter and the published averages labelled on this page. They are not financial or energy advice, and they cannot know your utility's exact tariff, taxes or tier structure. For a billing question, check your own electricity bill or ask your utility; for a solar purchase, get quotes for your own roof." } },
+        { "@type": "Question", "name": "How much does it cost to charge an EV at home per month?", "acceptedAnswer": { "@type": "Answer", "text": "At the default 17.23¢/kWh and 35 kWh per 100 miles, driving 1,000 miles a month uses 350 kWh and costs $60.30 a month — about $723.60 a year — or 6.03¢ per mile. A more efficient car at 30 kWh per 100 miles doing 800 miles a month costs $41.35 a month, while a larger car at 40 kWh per 100 miles doing 1,500 miles costs $103.38 a month. Your own rate is the biggest lever: replace the default with the rate on your bill. Guide 4 works through all three examples." } }
       ]
     }
   ]
@@ -251,7 +252,7 @@
           </div>
           <p class="formula">How it works: <code>energy per charge = battery × (charge to % − charge from %)</code>; <code>cost per mile = (efficiency ÷ 100) × rate</code>; monthly energy = miles × efficiency ÷ 100.</p>
         </div>
-        <p class="help">Estimate only. Typical EVs are rated at 25–40 kWh per 100 miles in EPA figures; the 35 kWh/100 mi default sits in the middle of that range. Home charging also has small charger losses that this estimate does not add.</p>
+        <p class="help">Estimate only. Typical EVs are rated at 25–40 kWh per 100 miles in EPA figures; the 35 kWh/100 mi default sits in the middle of that range. Home charging also has small charger losses that this estimate does not add. <a href="#guide-ev">Guide 4 below works through a home-charging example step by step.</a></p>
       </article>
 
       <!-- 4. LED Savings -->
@@ -346,7 +347,7 @@
 
   <section id="guides">
     <h2 class="sec">Electricity guides</h2>
-    <p class="secsub">Three short, practical guides that show the working behind the calculators — each with a worked example you can check against the tools above. Everything here is an estimate for planning, never financial or energy advice.</p>
+    <p class="secsub">Four short, practical guides that show the working behind the calculators — each with a worked example you can check against the tools above. Everything here is an estimate for planning, never financial or energy advice.</p>
 
     <article class="guide">
       <h3>Guide 1 — How to calculate what an appliance costs to run</h3>
@@ -370,6 +371,15 @@
       <p>Read the result with its limits in mind. Simple payback ignores panel degradation (roughly 0.5% a year), maintenance, inverter replacement and the time value of money, and it assumes you use or are credited for everything you generate — export rates vary by utility. One dated fact matters for 2026 quotes: the federal 30% residential solar credit <b>ended for installations after 31 December 2025</b>, so current payback figures are pre-incentive unless a state or utility programme applies to you. The calculator on this page deliberately has no credit input.</p>
       <p class="worked"><b>Worked example:</b> a 6 kW system at 1,400 kWh/kW/year generates 6 × 1,400 = <b>8,400 kWh a year</b>. At 17.23¢/kWh that saves 8,400 × $0.1723 = <b>$1,447.32 a year</b>. Against an $18,000 system cost, simple payback is $18,000 ÷ $1,447.32 = <b>12.44 years</b>, and the 25-year net saving is 25 × $1,447.32 − $18,000 = <b>$18,183.00</b> before maintenance and degradation.</p>
       <p class="cta">Try your own roof's numbers in <a href="#tool-solar">Tool 5 — Solar Panel Savings Calculator</a>.</p>
+    </article>
+
+    <article class="guide" id="guide-ev">
+      <h3>Guide 4 — How much does it cost to charge an EV at home?</h3>
+      <p>Home charging has two numbers people mix up: the cost of one charge, and the cost of a month of driving. They come from the same two inputs — how much energy the car takes, and what your electricity costs. Energy per charge is the battery size times the share of the battery you fill: a 75 kWh battery charged from 20% to 80% takes 75 × 0.60 = 45 kWh. Multiply by your rate and you have the cost of the charge. The monthly figure works the other way round, from distance: monthly energy is miles driven times the car's efficiency, and the cost is that energy times your rate.</p>
+      <p class="worked"><b>Worked example — the calculator's defaults:</b> a 75 kWh battery, charged from 20% to 80%, at 17.23¢/kWh, driving 1,000 miles a month at 35 kWh per 100 miles. Energy per charge: 75 × (80 − 20) ÷ 100 = <b>45.00 kWh</b>, costing 45 × $0.1723 = <b>$7.75</b>. Cost per mile: 35 ÷ 100 × 17.23¢ = <b>6.03¢</b>. Monthly energy: 1,000 × 35 ÷ 100 = <b>350.00 kWh</b>, costing <b>$60.30</b> a month — <b>$723.60</b> over a year. A full charge from empty, 0% to 100%, would be 75 kWh for <b>$12.92</b>.</p>
+      <p>The same maths at other sizes shows what moves the bill. A smaller, more efficient car — a 60 kWh battery charged from 10% to 90% at 30 kWh per 100 miles, driving 800 miles a month: the charge adds 60 × 0.80 = 48.00 kWh for <b>$8.27</b>, the cost per mile is 30 ÷ 100 × 17.23¢ = <b>5.17¢</b>, and the month is 800 × 30 ÷ 100 = 240.00 kWh for <b>$41.35</b>. A larger, thirstier car — a 100 kWh battery charged from 20% to 80% at 40 kWh per 100 miles, driving 1,500 miles a month: the charge is 60.00 kWh for <b>$10.34</b>, the cost per mile is <b>6.89¢</b>, and the month is 600.00 kWh for <b>$103.38</b>. Your electricity rate is the biggest lever of the three: every cent on the rate moves the monthly cost by the monthly kWh, so replace the 17.23¢ default with the rate on your own bill before trusting any of these figures.</p>
+      <p>Two things the estimate leaves out. First, charging losses: the metered energy is slightly more than the energy that lands in the battery, because the charger and the battery both lose a little as heat — the calculator does not add that, so a real charging session costs a touch more than the figure shown. Second, the rate itself: the default is the US residential average, but time-of-use tariffs charge less overnight, which is when most home charging happens, so an overnight rate can bring the real cost below the estimate. Either way, the shape of the answer stays the same: a charge is a few dollars, a month of driving is tens of dollars, and the per-mile cost is a few cents.</p>
+      <p class="cta">Try your own battery and mileage in <a href="#tool-ev">Tool 3 — EV Charging Cost Calculator</a>.</p>
     </article>
   </section>
 
@@ -405,6 +415,10 @@
       <summary>Is this financial or energy advice?</summary>
       <div class="ans">No. These calculators give estimates from the figures you enter and the published averages labelled on this page. They are not financial or energy advice, and they cannot know your utility's exact tariff, taxes or tier structure. For a billing question, check your own electricity bill or ask your utility; for a solar purchase, get quotes for your own roof.</div>
     </details>
+    <details>
+      <summary>How much does it cost to charge an EV at home per month?</summary>
+      <div class="ans">At the default 17.23¢/kWh and 35 kWh per 100 miles, driving 1,000 miles a month uses 350 kWh and costs $60.30 a month — about $723.60 a year — or 6.03¢ per mile. A more efficient car at 30 kWh per 100 miles doing 800 miles a month costs $41.35 a month, while a larger car at 40 kWh per 100 miles doing 1,500 miles costs $103.38 a month. Your own rate is the biggest lever: replace the default with the rate on your bill. Guide 4 works through all three examples.</div>
+    </details>
   </section>
 
   <section id="more">
@@ -422,6 +436,7 @@
       <a href="https://activemuse5.github.io/tip-bill-calculators/">Tip &amp; Bill Calculators</a>
       <a href="https://activemuse5.github.io/roofing-calculators/">Roofing Calculators</a>
       <a href="https://activemuse5.github.io/paycheck-calculators/">Paycheck Calculators</a>
+      <a href="https://activemuse5.github.io/sales-tax-calculators/">Sales Tax Calculators</a>
     </div>
   </section>
 
