@@ -48,7 +48,8 @@
         { "@type": "Question", "name": "How much does it cost to charge an electric car?", "acceptedAnswer": { "@type": "Answer", "text": "It depends on the battery and your rate. Charging a 75 kWh battery from 20% to 80% adds 45 kWh, which costs $7.75 at 17.23¢/kWh. Per mile, a typical EV uses 25–40 kWh per 100 miles (EPA ratings); at the default 35 kWh/100 mi the cost is 6.03¢ per mile, or $60.30 a month for 1,000 miles." } },
         { "@type": "Question", "name": "How much electricity does a 1 kW solar system produce?", "acceptedAnswer": { "@type": "Answer", "text": "About 1,400 kWh per year at the US average, based on NREL PVWatts estimates (a median of about 1,370 kWh and a household-weighted average of about 1,414 kWh per kW per year). Sunny locations produce more and cloudy ones less, so the output field in the Solar Panel Savings Calculator is editable — use a quote or a PVWatts figure for your own roof if you have one." } },
         { "@type": "Question", "name": "Is this financial or energy advice?", "acceptedAnswer": { "@type": "Answer", "text": "No. These calculators give estimates from the figures you enter and the published averages labelled on this page. They are not financial or energy advice, and they cannot know your utility's exact tariff, taxes or tier structure. For a billing question, check your own electricity bill or ask your utility; for a solar purchase, get quotes for your own roof." } },
-        { "@type": "Question", "name": "How much does it cost to charge an EV at home per month?", "acceptedAnswer": { "@type": "Answer", "text": "At the default 17.23¢/kWh and 35 kWh per 100 miles, driving 1,000 miles a month uses 350 kWh and costs $60.30 a month — about $723.60 a year — or 6.03¢ per mile. A more efficient car at 30 kWh per 100 miles doing 800 miles a month costs $41.35 a month, while a larger car at 40 kWh per 100 miles doing 1,500 miles costs $103.38 a month. Your own rate is the biggest lever: replace the default with the rate on your bill. Guide 4 works through all three examples." } }
+        { "@type": "Question", "name": "How much does it cost to charge an EV at home per month?", "acceptedAnswer": { "@type": "Answer", "text": "At the default 17.23¢/kWh and 35 kWh per 100 miles, driving 1,000 miles a month uses 350 kWh and costs $60.30 a month — about $723.60 a year — or 6.03¢ per mile. A more efficient car at 30 kWh per 100 miles doing 800 miles a month costs $41.35 a month, while a larger car at 40 kWh per 100 miles doing 1,500 miles costs $103.38 a month. Your own rate is the biggest lever: replace the default with the rate on your bill. Guide 4 works through all three examples." } },
+        { "@type": "Question", "name": "How do I work out my power bill?", "acceptedAnswer": { "@type": "Answer", "text": "Take the kWh on your bill, multiply by your rate, add the fixed monthly charge, then add tax on the subtotal. At the defaults — 874 kWh at 17.23¢/kWh with a $10 fixed charge and no tax — the energy charge is $150.59 and the total is $160.59 a month, about $5.35 a day. With 5% tax the total is $168.62. Guide 5 works through the whole calculation." } }
       ]
     }
   ]
@@ -224,7 +225,7 @@
           </div>
           <p class="formula">How it works: <code>energy charge = kWh × rate</code>, then the fixed charge is added, then <code>tax = tax % × (energy + fixed)</code>. The total is the sum of the three lines shown.</p>
         </div>
-        <p class="help">Estimate only — this tool uses one flat rate. Many utilities charge tiered or time-of-use rates, so a real bill can differ; Guide 2 below explains why. The 874 kWh default is the average US home (EIA 2025).</p>
+        <p class="help">Estimate only — this tool uses one flat rate. Many utilities charge tiered or time-of-use rates, so a real bill can differ; Guide 2 below explains why. <a href="#guide-bill">Guide 5 below works through your bill step by step.</a> The 874 kWh default is the average US home (EIA 2025).</p>
       </article>
 
       <!-- 3. EV Charging -->
@@ -347,7 +348,7 @@
 
   <section id="guides">
     <h2 class="sec">Electricity guides</h2>
-    <p class="secsub">Four short, practical guides that show the working behind the calculators — each with a worked example you can check against the tools above. Everything here is an estimate for planning, never financial or energy advice.</p>
+    <p class="secsub">Five short, practical guides that show the working behind the calculators — each with a worked example you can check against the tools above. Everything here is an estimate for planning, never financial or energy advice.</p>
 
     <article class="guide">
       <h3>Guide 1 — How to calculate what an appliance costs to run</h3>
@@ -380,6 +381,16 @@
       <p>The same maths at other sizes shows what moves the bill. A smaller, more efficient car — a 60 kWh battery charged from 10% to 90% at 30 kWh per 100 miles, driving 800 miles a month: the charge adds 60 × 0.80 = 48.00 kWh for <b>$8.27</b>, the cost per mile is 30 ÷ 100 × 17.23¢ = <b>5.17¢</b>, and the month is 800 × 30 ÷ 100 = 240.00 kWh for <b>$41.35</b>. A larger, thirstier car — a 100 kWh battery charged from 20% to 80% at 40 kWh per 100 miles, driving 1,500 miles a month: the charge is 60.00 kWh for <b>$10.34</b>, the cost per mile is <b>6.89¢</b>, and the month is 600.00 kWh for <b>$103.38</b>. Your electricity rate is the biggest lever of the three: every cent on the rate moves the monthly cost by the monthly kWh, so replace the 17.23¢ default with the rate on your own bill before trusting any of these figures.</p>
       <p>Two things the estimate leaves out. First, charging losses: the metered energy is slightly more than the energy that lands in the battery, because the charger and the battery both lose a little as heat — the calculator does not add that, so a real charging session costs a touch more than the figure shown. Second, the rate itself: the default is the US residential average, but time-of-use tariffs charge less overnight, which is when most home charging happens, so an overnight rate can bring the real cost below the estimate. Either way, the shape of the answer stays the same: a charge is a few dollars, a month of driving is tens of dollars, and the per-mile cost is a few cents.</p>
       <p class="cta">Try your own battery and mileage in <a href="#tool-ev">Tool 3 — EV Charging Cost Calculator</a>.</p>
+    </article>
+
+    <article class="guide" id="guide-bill">
+      <h3>Guide 5 — How to work out your power bill</h3>
+      <p>Your power bill has three lines, and the calculation is just those three lines added together. First, the <b>energy charge</b>: the kWh on your bill multiplied by your rate — energy = kWh × rate. Second, the <b>fixed monthly charge</b>: a flat fee for the meter and the connection, printed on your bill, which you pay even if you use nothing. Third, <b>tax</b>: a percentage applied to the energy charge plus the fixed charge. Total = energy + fixed + tax. That is exactly the formula in Tool 2 above, and it is the whole calculation — there is no hidden fourth line.</p>
+      <p>Two numbers do most of the work, and both are printed on your bill: the kWh you used, and your rate in cents per kWh. If you cannot find them, the defaults on this page are the US averages for 2025 (EIA): 874 kWh a month at 17.23¢/kWh. Replace both with your own figures before trusting the result — your rate is the biggest lever, because every cent on it moves the monthly total by your monthly kWh.</p>
+      <p class="worked"><b>Worked example — the calculator's defaults:</b> 874 kWh at 17.23¢/kWh. Energy charge: 874 × $0.1723 = <b>$150.59</b>. Add the $10 fixed charge and the total is <b>$160.59 a month</b> before tax — about <b>$5.35 a day</b> (874 ÷ 30 = 29.13 kWh a day, costing $5.02, plus $10 ÷ 30 = $0.33 of fixed charge a day). With 5% tax, the tax is 5% × $160.59 = <b>$8.03</b> and the total becomes <b>$168.62</b>.</p>
+      <p class="worked"><b>Worked example — a smaller home:</b> 500 kWh at the same 17.23¢/kWh. Energy charge: 500 × $0.1723 = <b>$86.15</b>. Add the $10 fixed charge: $96.15. With 5% tax, the tax is 5% × $96.15 = <b>$4.81</b> and the total is <b>$100.96</b>. The fixed charge is a bigger share of a small bill — $10 of $96.15, about 10% — which is why a low-use month never falls as far as the kWh alone suggest.</p>
+      <p>One warning from Guide 2 still applies: this is a single flat rate. If your utility charges tiered rates or time-of-use rates, the rate on your bill is an average, and a month with heavy peak-hour use will cost more than kWh × that average. Compare your bill line by line against the three lines in Tool 2 — energy, fixed, tax — and the gap, if there is one, tells you which line your estimate missed.</p>
+      <p class="cta">Build your own bill line by line in <a href="#tool-bill">Tool 2 — Monthly Electricity Bill Calculator</a>.</p>
     </article>
   </section>
 
@@ -419,6 +430,10 @@
       <summary>How much does it cost to charge an EV at home per month?</summary>
       <div class="ans">At the default 17.23¢/kWh and 35 kWh per 100 miles, driving 1,000 miles a month uses 350 kWh and costs $60.30 a month — about $723.60 a year — or 6.03¢ per mile. A more efficient car at 30 kWh per 100 miles doing 800 miles a month costs $41.35 a month, while a larger car at 40 kWh per 100 miles doing 1,500 miles costs $103.38 a month. Your own rate is the biggest lever: replace the default with the rate on your bill. Guide 4 works through all three examples.</div>
     </details>
+    <details>
+      <summary>How do I work out my power bill?</summary>
+      <div class="ans">Take the kWh on your bill, multiply by your rate, add the fixed monthly charge, then add tax on the subtotal. At the defaults — 874 kWh at 17.23¢/kWh with a $10 fixed charge and no tax — the energy charge is $150.59 and the total is $160.59 a month, about $5.35 a day. With 5% tax the total is $168.62. Guide 5 works through the whole calculation.</div>
+    </details>
   </section>
 
   <section id="more">
@@ -437,6 +452,7 @@
       <a href="https://activemuse5.github.io/roofing-calculators/">Roofing Calculators</a>
       <a href="https://activemuse5.github.io/paycheck-calculators/">Paycheck Calculators</a>
       <a href="https://activemuse5.github.io/sales-tax-calculators/">Sales Tax Calculators</a>
+      <a href="https://activemuse5.github.io/pallet-calculators/">Pallet Calculators</a>
     </div>
   </section>
 
