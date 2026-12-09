@@ -50,7 +50,8 @@
         { "@type": "Question", "name": "Is this financial or energy advice?", "acceptedAnswer": { "@type": "Answer", "text": "No. These calculators give estimates from the figures you enter and the published averages labelled on this page. They are not financial or energy advice, and they cannot know your utility's exact tariff, taxes or tier structure. For a billing question, check your own electricity bill or ask your utility; for a solar purchase, get quotes for your own roof." } },
         { "@type": "Question", "name": "How much does it cost to charge an EV at home per month?", "acceptedAnswer": { "@type": "Answer", "text": "At the default 17.23¢/kWh and 35 kWh per 100 miles, driving 1,000 miles a month uses 350 kWh and costs $60.30 a month — about $723.60 a year — or 6.03¢ per mile. A more efficient car at 30 kWh per 100 miles doing 800 miles a month costs $41.35 a month, while a larger car at 40 kWh per 100 miles doing 1,500 miles costs $103.38 a month. Your own rate is the biggest lever: replace the default with the rate on your bill. Guide 4 works through all three examples." } },
         { "@type": "Question", "name": "How do I work out my power bill?", "acceptedAnswer": { "@type": "Answer", "text": "Take the kWh on your bill, multiply by your rate, add the fixed monthly charge, then add tax on the subtotal. At the defaults — 874 kWh at 17.23¢/kWh with a $10 fixed charge and no tax — the energy charge is $150.59 and the total is $160.59 a month, about $5.35 a day. With 5% tax the total is $168.62. Guide 5 works through the whole calculation." } },
-        { "@type": "Question", "name": "How many kWh does a home use per month?", "acceptedAnswer": { "@type": "Answer", "text": "About 874 kWh a month, according to EIA 2025 data — that is the default in the Monthly Electricity Bill Calculator. That is 29.13 kWh a day in a 30-day month and 10,488 kWh a year, costing $150.59 a month in energy at 17.23¢/kWh, or $160.59 with a typical $10 fixed charge. Your own figure is on your electricity bill — put it into Tool 2 for a total that matches your home. Guide 6 works through the daily, monthly and yearly figures." } }
+        { "@type": "Question", "name": "How many kWh does a home use per month?", "acceptedAnswer": { "@type": "Answer", "text": "About 874 kWh a month, according to EIA 2025 data — that is the default in the Monthly Electricity Bill Calculator. That is 29.13 kWh a day in a 30-day month and 10,488 kWh a year, costing $150.59 a month in energy at 17.23¢/kWh, or $160.59 with a typical $10 fixed charge. Your own figure is on your electricity bill — put it into Tool 2 for a total that matches your home. Guide 6 works through the daily, monthly and yearly figures." } },
+        { "@type": "Question", "name": "How can I estimate my electricity bill before it arrives?", "acceptedAnswer": { "@type": "Answer", "text": "Add up your big electricity users in kWh, multiply by your rate, then add the fixed charge and tax. A heater (360 kWh a month) plus EV charging (350 kWh) plus old-style bulbs (54 kWh) is 764 kWh — at 17.23¢/kWh the energy charge is $131.64, $141.64 with a $10 fixed charge, or $148.72 with 5% tax. Guide 7 works through the whole estimate, including what swapping to LEDs and running the heater half as long saves." } }
       ]
     }
   ]
@@ -201,7 +202,7 @@
           </div>
           <p class="formula">How it works: <code>daily kWh = watts × hours per day ÷ 1,000</code>; monthly energy uses your days-per-month figure (30-day month by default), yearly energy is daily × 365, and <code>cost = kWh × rate</code>.</p>
         </div>
-        <p class="help">Estimate only. The wattage is printed on the appliance's label or plug — a 1,500 W space heater is the default here because it is one of the most expensive common appliances to run.</p>
+        <p class="help">Estimate only. The wattage is printed on the appliance's label or plug — a 1,500 W space heater is the default here because it is one of the most expensive common appliances to run. <a href="#guide-bill-estimate">Guide 7 below adds up your appliances into a whole-month bill estimate.</a></p>
       </article>
 
       <!-- 2. Monthly Bill -->
@@ -349,7 +350,7 @@
 
   <section id="guides">
     <h2 class="sec">Electricity guides</h2>
-    <p class="secsub">Six short, practical guides that show the working behind the calculators — each with a worked example you can check against the tools above. Everything here is an estimate for planning, never financial or energy advice.</p>
+    <p class="secsub">Seven short, practical guides that show the working behind the calculators — each with a worked example you can check against the tools above. Everything here is an estimate for planning, never financial or energy advice.</p>
 
     <article class="guide">
       <h3>Guide 1 — How to calculate what an appliance costs to run</h3>
@@ -403,6 +404,16 @@
       <p>To use your own figure, take the kWh from your latest bill, divide by 30 for the daily figure and multiply by 12 for the yearly figure, then put the monthly kWh and your rate into Tool 2. Compare the three-line total (energy + fixed + tax) against the average $160.59, not the kWh alone, because the fixed charge and tax sit on top of the energy charge — and a low-use month never falls as far as the kWh alone suggest, since the fixed charge stays the same.</p>
       <p class="cta">Build your own bill line by line in <a href="#tool-bill">Tool 2 — Monthly Electricity Bill Calculator</a>.</p>
     </article>
+
+    <article class="guide" id="guide-bill-estimate">
+      <h3>Guide 7 — Estimate your electricity bill from what you use</h3>
+      <p>Guide 5 starts from the kWh printed on your bill. But what if the bill has not arrived yet, or you want to know <i>before</i> you buy an appliance what it will do to the bill? Then work the other way round: add up what your appliances use, and build the bill from the total. For each appliance, monthly kWh = watts × hours per day × 30 ÷ 1,000 — the same formula as Tool 1 — then add the appliances together, multiply the total by your rate, add the fixed monthly charge, and add tax on the subtotal. The fixed charge and tax are the same two lines as in Guide 5; only the kWh figure is built up instead of read off a bill.</p>
+      <p>Two things make the estimate honest. First, count only the big users — a heater, EV charging, an old fridge — and do not chase every phone charger: small loads add up to a few kWh, while one heater is hundreds. Second, use the hours each appliance <i>actually</i> runs, not the hours it is plugged in; a heater on a thermostat, or a TV on standby, runs far fewer hours than it is switched on for.</p>
+      <p class="worked"><b>Worked example — the calculator's defaults:</b> a 1,500 W space heater running 8 hours a day (360 kWh a month, Tool 1's default), EV charging for 1,000 miles a month at 35 kWh per 100 miles (350 kWh, Tool 3's default), and ten old 60 W bulbs running 3 hours a day (54 kWh, Tool 4's defaults). Added up: 360 + 350 + 54 = <b>764 kWh a month</b> — about 25.47 kWh a day, and about 87% of the 874 kWh average home. At 17.23¢/kWh the energy charge is 764 × $0.1723 = <b>$131.64</b>; add the $10 fixed charge for <b>$141.64</b>, and with 5% tax ($7.08) the estimated bill is <b>$148.72 a month</b>. The heater alone is about 47% of the total and the car about 46% — the bulbs are only about 7%, which is why the big users decide the bill.</p>
+      <p class="worked"><b>Worked example — the same home, cheaper:</b> run the heater 4 hours a day instead of 8 (180 kWh) and swap the ten old bulbs for 9 W LEDs (8.1 kWh), keeping the EV the same (350 kWh). The new total is 180 + 350 + 8.1 = <b>538.1 kWh a month</b> — about 17.94 kWh a day, and about 62% of the average home. Energy: 538.1 × $0.1723 = <b>$92.71</b>; with the $10 fixed charge <b>$102.71</b>, and with 5% tax ($5.14) the bill is <b>$107.85 a month</b> — <b>$40.87 a month less</b> than the first example. The bulb swap alone saves 45.9 kWh a month ($7.91); halving the heater saves 180 kWh ($31.01). One cent of rounding: Tool 3 displays the EV month as $60.30 while exact decimal arithmetic gives $60.31, so add the kWh first and apply the rate once, as above, rather than adding the tools' displayed dollar figures.</p>
+      <p>To use your own figures, list your three biggest users, work out each one's monthly kWh in Tool 1, add them, and put the total into Tool 2 with your rate, fixed charge and tax. If the estimate lands far from your real bill, the gap is usually an appliance you forgot — a water heater, a second fridge, or a heater running longer than you thought — and finding it is the point of the exercise.</p>
+      <p class="cta">Work out each appliance in <a href="#tool-appliance">Tool 1 — Appliance Electricity Cost Calculator</a>, then build the bill in <a href="#tool-bill">Tool 2 — Monthly Electricity Bill Calculator</a>.</p>
+    </article>
   </section>
 
   <section id="faq">
@@ -449,6 +460,10 @@
       <summary>How many kWh does a home use per month?</summary>
       <div class="ans">About 874 kWh a month, according to EIA 2025 data — that is the default in the Monthly Electricity Bill Calculator. That is 29.13 kWh a day in a 30-day month and 10,488 kWh a year, costing $150.59 a month in energy at 17.23¢/kWh, or $160.59 with a typical $10 fixed charge. Your own figure is on your electricity bill — put it into Tool 2 for a total that matches your home. Guide 6 works through the daily, monthly and yearly figures.</div>
     </details>
+    <details>
+      <summary>How can I estimate my electricity bill before it arrives?</summary>
+      <div class="ans">Add up your big electricity users in kWh, multiply by your rate, then add the fixed charge and tax. A heater (360 kWh a month) plus EV charging (350 kWh) plus old-style bulbs (54 kWh) is 764 kWh — at 17.23¢/kWh the energy charge is $131.64, $141.64 with a $10 fixed charge, or $148.72 with 5% tax. Guide 7 works through the whole estimate, including what swapping to LEDs and running the heater half as long saves.</div>
+    </details>
   </section>
 
   <section id="more">
@@ -469,6 +484,7 @@
       <a href="https://activemuse5.github.io/sales-tax-calculators/">Sales Tax Calculators</a>
       <a href="https://activemuse5.github.io/pallet-calculators/">Pallet Calculators</a>
       <a href="https://activemuse5.github.io/cbm-container-calculators/">CBM &amp; Container Calculators</a>
+      <a href="https://activemuse5.github.io/shipping-cost-transit-calculators/">Shipping Cost &amp; Transit Time Calculators</a>
     </div>
   </section>
 
